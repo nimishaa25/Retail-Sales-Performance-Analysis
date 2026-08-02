@@ -317,17 +317,3 @@ Potential enhancements include:
 - Sample Superstore Dataset
 
 ---
-
-# 👩‍💻 Author
-
-**Nimisha Bhamare**
-
-Final Year Electronics & Telecommunication Engineering Student
-
-Honours in Data Science
-
-Aspiring Data Analyst | Excel | SQL | Power BI | Python
-
----
-
-## ⭐ If you found this project useful, feel free to star the repository!
